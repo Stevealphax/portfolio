@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf8f5;
+  --foreground: #18181b;
+  --card: #ffffff;
+  --muted: #f2efe9;
+  --muted-foreground: #66666b;
+  --border: #e5e2d8;
+  --accent: #b45309;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Serif typography definitions */
+.font-serif {
+  font-family: var(--font-serif), "Playfair Display", Georgia, Cambria, serif;
+}
+
+.font-sans {
+  font-family: var(--font-sans), "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* Luxury Editorial Styling */
+.editorial-bg {
+  background-color: #faf8f5;
+}
+
+.editorial-border {
+  border-color: #e5e2d8;
+}
+
+/* Glassmorphism & Halo Graphics */
+.halo-container {
+  position: relative;
+}
+
+.halo-ring-1 {
+  position: absolute;
+  inset: -16px;
+  border-radius: 9999px;
+  border: 1.5px dashed #d6d1c4;
+  animation: spinSlow 50s linear infinite;
+}
+
+.halo-ring-2 {
+  position: absolute;
+  inset: -32px;
+  border-radius: 9999px;
+  border: 1px solid rgba(180, 83, 9, 0.12);
+  animation: spinReverse 70s linear infinite;
+}
+
+.halo-ring-3 {
+  position: absolute;
+  inset: -48px;
+  border-radius: 9999px;
+  border: 1px dashed rgba(24, 24, 27, 0.05);
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Gold Gradient Text Accent */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #18181b 0%, #b45309 50%, #d97706 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #faf8f5;
+}
+::-webkit-scrollbar-thumb {
+  background: #c8c3b4;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b45309;
+}
